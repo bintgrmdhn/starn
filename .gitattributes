@@ -1,0 +1,4 @@
+*.css linguist-generated=false linguist-detectable=true
+*.js linguist-generated=false linguist-detectable=true
+# only embedded fonts and logo, not hand-written code
+css/fonts.css linguist-vendored=true
