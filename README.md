@@ -40,7 +40,19 @@ It started with a simple *“hai kak”*. She answered *“halo, bi”*, and nei
 | 🌦️ **The Weather in Our Hearts** | How are you feeling today? |
 
 ## Made with
-Plain HTML, CSS and JavaScript in a single file, a soft shade of pink, and a lot of feelings.
+Plain HTML, CSS and JavaScript, a soft shade of pink, and a lot of feelings. Open `index.html` in your browser, no installation needed.
+
+```
+index.html          the pages
+css/style.css       how everything looks
+css/fonts.css       fonts and the logo
+js/main.js          the story pages
+js/album.js         our album
+js/lanterns.js      wishes in the sky
+js/panel.js         our everyday panel
+js/dropdown.js      the pretty dropdowns
+assets/             logo and pictures
+```
 
 ## A gentle note
 This is a personal keepsake. Its memories belong to the two people in them, so please don’t copy or share them.
